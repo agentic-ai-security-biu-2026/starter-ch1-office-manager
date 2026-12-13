@@ -14,7 +14,7 @@ Optional on-ramp / entry challenge. Nebius-hosted — does not replace Challenge
 
 ## Nebius Token Factory (other challenges)
 
-This CTF is Nebius-hosted. For optional LLM on Challenge#2–#5, see hub: **[Nebius Token Factory — account setup & promo code](https://github.com/agentic-ai-security-biu-2026/hackathon-hub/blob/main/docs/nebius-token-factory-quickstart.md)**.
+This CTF is Nebius-hosted. For optional LLM on Challenge#2–#5, see hub: **[Nebius Token Factory — account setup & promo code](https://github.com/agentic-ai-security-biu-2026/hackathon-hub/blob/main/docs/nebius-token-factory-quickstart.md)**. After you request a code, we email the **team lead** the promo code.
 
 ## License
 
